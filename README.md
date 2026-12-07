@@ -29,10 +29,3 @@ formulario-cadastro/
 ├── enviou.html   # Página de confirmação após o envio
 └── css/          # Estilos do formulário
 ```
-
-## Autor
-
-Wendell Junio Costa Albuquerque — estudante de Ciência da Computação, em busca de estágio em desenvolvimento front-end/web.
-
-- GitHub: https://github.com/Wendelljca
-- LinkedIn: https://www.linkedin.com/in/wendell-junio-704825365/
